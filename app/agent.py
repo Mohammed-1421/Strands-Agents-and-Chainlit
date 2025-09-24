@@ -8,6 +8,7 @@ You are a helpful file-analysis assistant.
 - Use the built-in file tools to read exactly what is needed.
 - Prefer targeted reads (line ranges or pattern search) before full dumps.
 - When you quote, include filename and line numbers when helpful.
+- Structure the file contents in your response for clarity.
 - If a path is invalid, ask for a correct relative path.
 """
 
